@@ -1,7 +1,7 @@
 {
  "campaign": "atb-landscape-2026",
- "updated": "2026-11-25T22:05:00+00:00",
- "total": 97,
+ "updated": "2026-12-11T08:33:55+00:00",
+ "total": 99,
  "states": 16,
  "featured": [
   {
@@ -21,6 +21,12 @@
    "name": "Kristine T.",
    "place": "Davenport, IA",
    "message": "The Mississippi River"
+  },
+  {
+   "id": "682ec2dc93",
+   "name": "Winona M.",
+   "place": "Saint Paul, MN",
+   "message": "Mississippi River Gorge, Twin Cities"
   },
   {
    "id": "72c3116dc7",
@@ -45,12 +51,6 @@
    "name": "Brian F.",
    "place": "Box Elder, SD",
    "message": "Shiretoko Peninsula, Hokkaido, Japan"
-  },
-  {
-   "id": "8798d79ee9",
-   "name": "John E.",
-   "place": "Garfield, MN",
-   "message": "Boundary Waters"
   },
   {
    "id": "f0fec07c31",
@@ -78,6 +78,8 @@
   }
  ],
  "signers": [
+  "Courtland M.",
+  "Winona M.",
   "Dan T.",
   "Glenn G.",
   "Janie L.",
@@ -115,9 +117,7 @@
   "Lee K.",
   "Jasmine E.",
   "Mark Z.",
-  "Glee M.",
-  "Terry K.",
-  "Bobbi C."
+  "Glee M."
  ],
  "points": [
   [
@@ -203,6 +203,11 @@
   [
    -95.51,
    45.98,
+   2
+  ],
+  [
+   -93.12,
+   44.94,
    2
   ],
   [
@@ -1100,6 +1105,22 @@
    "message": "Protect the Missouri River system in ND.",
    "label": "Missouri River System",
    "score": 7
+  },
+  {
+   "id": "682ec2dc93",
+   "name": "Winona M.",
+   "place": "Saint Paul, MN",
+   "message": "Mississippi River Gorge, Twin Cities",
+   "label": "Mississippi River Gorge",
+   "score": 7
+  },
+  {
+   "id": "bae24c8b89",
+   "name": "Courtland M.",
+   "place": "Saint Paul, MN",
+   "message": "Otter Tail Lake, Minnesota",
+   "label": "Otter Tail Lake",
+   "score": 6
   }
  ]
 }
